@@ -1,0 +1,7 @@
+streamlit[pdf]>=1.50
+pypdf>=4.3
+pikepdf>=9.0
+pypdfium2>=4.30
+Pillow>=10.0
+reportlab>=4.2
+cryptography>=42.0

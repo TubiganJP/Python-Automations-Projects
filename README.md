@@ -10,6 +10,7 @@ A collection of Python automation utilities for file management and system monit
 | [File backup](Python-Automations-Projects-Re-uploaded-from-Before-/File%20Back%20up/) | Creates and manages backups of files and directories. |
 | [File management](Python-Automations-Projects-Re-uploaded-from-Before-/File%20Management/) | Organizes files by type or according to configurable rules. |
 | [System monitoring](Python-Automations-Projects-Re-uploaded-from-Before-/System%20Monitoring/) | Tracks system performance, generates reports and graphs, and sends notifications. |
+| [PDF Toolkit](Python-Automations-Projects-Re-uploaded-from-Before-/PDF%20Toolkit/) | Local Streamlit toolbox for merging, splitting, organizing, compressing, converting, protecting, and extracting PDFs. |
 
 ## Features
 
@@ -19,13 +20,15 @@ A collection of Python automation utilities for file management and system monit
 - CPU, memory, disk, and network monitoring
 - Performance analysis and report generation
 - Graph generation and notification support
+- PDF merging, splitting, page organizing, and lossless compression
+- PDF conversion, password protection, watermarks, text extraction, and metadata editing
 
 ## Requirements
 
-- Python 3.8 or newer
+- Python 3.10 or newer
 - A supported operating system (Windows, Linux, or macOS)
 
-Some scripts may require additional packages such as `psutil` or plotting libraries. Check the selected project's files or documentation for exact dependencies.
+Some scripts may require additional packages such as `psutil` or plotting libraries. The PDF Toolkit uses Streamlit and has its own `requirements.txt` inside its folder; see its README for setup instructions. Check the selected project's files or documentation for exact dependencies.
 
 ## Getting Started
 
@@ -61,7 +64,8 @@ Replace `system_monitor.py` with the script you want to use.
     ├── Duplicate file finder/
     ├── File Back up/
     ├── File Management/
-    └── System Monitoring/
+    ├── System Monitoring/
+    └── PDF Toolkit/
 ```
 
 ## Contributing
